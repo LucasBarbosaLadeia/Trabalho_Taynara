@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "Picanha Grelhada",
+    "description": "Corte nobre da carne bovina, grelhada na perfeição",
+    "price": 45.9,
+    "image": "picanha.jpg",
+    "category": "Carnes",
+    "ingredients": [
+      "Picanha bovina",
+      "Sal grosso",
+      "Pimenta do reino",
+      "Alho",
+      "Azeite extra virgem"
+    ],
+    "preparation": "A carne é temperada com sal grosso, pimenta e alho, depois grelhada na churrasqueira até o ponto ideal",
+    "allergens": ["Nenhum"],
+    "restrictions": ["Não adequado para vegetarianos"],
+    "preparationTime": "30 minutos",
+    "servings": "2-3 pessoas",
+    "calories": "350 kcal"
+  },
+  {
+    "id": 2,
+    "name": "Coxinha de Frango",
+    "description": "Salgadinho crocante com recheio de frango desfiado",
+    "price": 3.5,
+    "image": "coxinha.jpg",
+    "category": "Salgados",
+    "ingredients": [
+      "Frango desfiado",
+      "Batata",
+      "Farinha de trigo",
+      "Ovos",
+      "Pão ralado",
+      "Cebola",
+      "Alho",
+      "Temperos"
+    ],
+    "preparation": "Frango cozido e desfiado, misturado com batata amassada, empanado e frito até dourar",
+    "allergens": ["Glúten", "Ovos"],
+    "restrictions": ["Não adequado para celíacos"],
+    "preparationTime": "45 minutos",
+    "servings": "1 pessoa",
+    "calories": "280 kcal"
+  },
+  {
+    "id": 3,
+    "name": "Caipirinha de Limão",
+    "description": "Drink tradicional brasileiro com limão, açúcar e cachaça",
+    "price": 12.0,
+    "image": "caipirinha-limao.jpg",
+    "category": "Bebidas",
+    "ingredients": [
+      "Cachaça",
+      "Limão tahiti",
+      "Açúcar cristal",
+      "Gelo",
+      "Folhas de hortelã"
+    ],
+    "preparation": "Limão cortado em pedaços, macerado com açúcar, adicionada cachaça e gelo",
+    "allergens": ["Nenhum"],
+    "restrictions": ["Contém álcool - não adequado para menores de 18 anos"],
+    "preparationTime": "5 minutos",
+    "servings": "1 pessoa",
+    "calories": "180 kcal"
+  },
+  {
+    "id": 4,
+    "name": "Torta de Limão",
+    "description": "Sobremesa cremosa com base de biscoito e cobertura de limão",
+    "price": 8.5,
+    "image": "tortalimao.jpg",
+    "category": "Sobremesas",
+    "ingredients": [
+      "Biscoito de maisena",
+      "Manteiga",
+      "Leite condensado",
+      "Suco de limão",
+      "Gemas",
+      "Creme de leite"
+    ],
+    "preparation": "Base de biscoito triturado com manteiga, recheio cremoso de limão e cobertura de chantilly",
+    "allergens": ["Glúten", "Lactose", "Ovos"],
+    "restrictions": ["Não adequado para celíacos e intolerantes à lactose"],
+    "preparationTime": "2 horas (incluindo geladeira)",
+    "servings": "6 pessoas",
+    "calories": "420 kcal"
+  },
+  {
+    "id": 5,
+    "name": "Salmão Grelhado",
+    "description": "Salmão fresco grelhado com ervas finas",
+    "price": 38.9,
+    "image": "salmao.jpg",
+    "category": "Peixes",
+    "ingredients": [
+      "Salmão fresco",
+      "Azeite extra virgem",
+      "Ervas finas",
+      "Sal",
+      "Pimenta",
+      "Limão"
+    ],
+    "preparation": "Salmão temperado com ervas e grelhado até ficar macio por dentro e dourado por fora",
+    "allergens": ["Peixe"],
+    "restrictions": ["Não adequado para vegetarianos"],
+    "preparationTime": "20 minutos",
+    "servings": "1 pessoa",
+    "calories": "320 kcal"
+  },
+  {
+    "id": 6,
+    "name": "Salada Caesar",
+    "description": "Salada fresca com alface, croutons e molho caesar",
+    "price": 18.5,
+    "image": "salada-caesar.jpg",
+    "category": "Saladas",
+    "ingredients": [
+      "Alface americana",
+      "Croutons",
+      "Queijo parmesão",
+      "Molho caesar",
+      "Azeite",
+      "Limão"
+    ],
+    "preparation": "Alface lavada e cortada, misturada com croutons e molho caesar, finalizada com parmesão",
+    "allergens": ["Glúten", "Lactose", "Ovos"],
+    "restrictions": ["Não adequado para celíacos"],
+    "preparationTime": "10 minutos",
+    "servings": "1 pessoa",
+    "calories": "180 kcal"
+  },
+  {
+    "id": 7,
+    "name": "Hambúrguer Artesanal",
+    "description": "Hambúrguer com carne artesanal e ingredientes premium",
+    "price": 24.9,
+    "image": "hamburguer.jpg",
+    "category": "Lanches",
+    "ingredients": [
+      "Pão brioche",
+      "Carne bovina moída",
+      "Queijo cheddar",
+      "Alface",
+      "Tomate",
+      "Cebola roxa",
+      "Molho especial"
+    ],
+    "preparation": "Carne grelhada, montada no pão com todos os ingredientes e molho especial",
+    "allergens": ["Glúten", "Lactose", "Ovos"],
+    "restrictions": ["Não adequado para celíacos"],
+    "preparationTime": "15 minutos",
+    "servings": "1 pessoa",
+    "calories": "520 kcal"
+  },
+  {
+    "id": 8,
+    "name": "Pizza Margherita",
+    "description": "Pizza tradicional italiana com molho de tomate, mozzarella e manjericão",
+    "price": 32.9,
+    "image": "pizza-margherita.jpg",
+    "category": "Pizzas",
+    "ingredients": [
+      "Massa de pizza",
+      "Molho de tomate",
+      "Mozzarella",
+      "Manjericão fresco",
+      "Azeite extra virgem"
+    ],
+    "preparation": "Massa estendida, coberta com molho de tomate, mozzarella e manjericão, assada no forno",
+    "allergens": ["Glúten", "Lactose"],
+    "restrictions": ["Não adequado para celíacos"],
+    "preparationTime": "25 minutos",
+    "servings": "2 pessoas",
+    "calories": "450 kcal"
+  }
+]
